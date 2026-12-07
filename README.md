@@ -8,5 +8,5 @@ SaaS co-founder, based in Poland 🇵🇱
 - Ask me about: video marketing, running a startup, being an immigrant
 
 ## Find me
-🌐 Website: http://erilehmann.com/
-💼 LinkedIn: https://www.linkedin.com/in/erikalehmann/
+- 🌐 Website: http://erilehmann.com/
+- 💼 LinkedIn: https://www.linkedin.com/in/erikalehmann/
